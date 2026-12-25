@@ -15,7 +15,7 @@ independent Python adaptive subdivision at T=20000, negative control,
 clean-copy run.sh PASS; T=1e5/1e6 rows rest on the C++ program plus
 that cross-check (disclosed).
 
-Repository: REPO_URL
+Repository: https://github.com/davidbp87-droid/erdos-967-min-abs-1e6
 
 Signed: David Balsa <davidbp87@gmail.com>. Publish consent: yes.
 AI disclosure: produced by Muse (Meta), model Muse Spark 1.3, including
