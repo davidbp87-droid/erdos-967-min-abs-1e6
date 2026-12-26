@@ -1,5 +1,8 @@
 # Erdős Problem #967 — rigorous minimum of |1+2^{-1-it}+3^{-1-it}+5^{-1-it}| on |t|≤10^6 (finite partial result)
 
+> **Correction / citation update (2026-12-26).** A Zenodo deposit of 20 December 2026, DOI 10.5281/zenodo.25443949, claims a Lean proof that the sums are never zero; that claim is **not checked here** and must be looked at/cited (submission x3r5u4). The numerical minima in this package are separate information and do not by themselves establish novelty over, or refute, that claimed proof. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 ## Problem
 For 1<a_1<… with Σ1/a_i<∞, must 1+Σ a_k^{-1-it}≠0 for every real t?
 Yip (2025, arXiv:2512.16528) disproved the infinite case; the finite case,
